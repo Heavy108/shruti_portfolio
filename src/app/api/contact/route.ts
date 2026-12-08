@@ -24,7 +24,7 @@ export async function POST(request: NextRequest) {
 
         const mailOptions = {
             from: process.env.GMAIL_USER,
-            to: process.env.OWNER_EMAIL, // The email receiving the alerts
+            to: process.env.CONTACT_TO, // The email receiving the alerts
             subject: `New Contact Form Submission from ${name}`,
             html: `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
